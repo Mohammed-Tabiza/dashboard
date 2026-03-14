@@ -1,0 +1,11 @@
+[project]
+name = "innovation-dashboard"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "flask==3.0.3",
+    "pandas==2.2.2",
+    "plotly==5.22.0",
+]
